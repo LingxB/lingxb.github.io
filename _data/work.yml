@@ -11,6 +11,10 @@
         - { label: Support, url: /flexmeal/support }
         - { label: Privacy, url: /flexmeal/privacy }
 
+- section: Music
+  items:
+    - spotify: 0BRkeMLC18x0C8HCcX41N8  # "Phases" by Floating Strings
+
 - section: Photography
   items:
     - image: /assets/photo-1.jpg
