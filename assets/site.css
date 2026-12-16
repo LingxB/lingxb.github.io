@@ -27,3 +27,4 @@ footer{color:var(--muted);font-size:14px;padding-top:48px;padding-bottom:40px}
 .doc table{border-collapse:collapse;width:100%;font-size:15px}
 .doc th,.doc td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
 @media (max-width:520px){.app{flex-direction:column;gap:14px}.app img{width:60px;height:60px;border-radius:14px}.intro h1{font-size:34px}}
+.photo{margin:0 0 16px}.photo img{width:100%;height:auto;display:block;border-radius:14px}.photo figcaption{color:var(--muted);font-size:15px;margin-top:8px}

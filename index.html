@@ -8,7 +8,9 @@ description: Independent developer based in Barcelona. Maker of FlexMeal, a meal
 
 {% for group in site.data.work %}{% if group.items.size > 0 %}
 <h3 class="section-label">{{ group.section }}</h3>
-{% for item in group.items %}
+{% for item in group.items %}{% if item.image %}
+<figure class="photo"><img src="{{ item.image }}" alt="{{ item.alt }}" loading="lazy">{% if item.name %}<figcaption>{{ item.name }}</figcaption>{% endif %}</figure>
+{% else %}
 <article class="app">
   {% if item.icon %}<img src="{{ item.icon }}" alt="{{ item.name }} icon">{% endif %}
   <div>
@@ -21,7 +23,7 @@ description: Independent developer based in Barcelona. Maker of FlexMeal, a meal
     </div>
   </div>
 </article>
-{% endfor %}{% endif %}{% endfor %}
+{% endif %}{% endfor %}{% endif %}{% endfor %}
 
 <h3 class="section-label">Contact</h3>
 <p class="contact"><a href="https://github.com/LingxB">GitHub</a><a href="mailto:flexmeal.support@gmail.com">flexmeal.support@gmail.com</a></p>

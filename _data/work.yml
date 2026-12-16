@@ -10,3 +10,8 @@
       links:
         - { label: Support, url: /flexmeal/support }
         - { label: Privacy, url: /flexmeal/privacy }
+
+- section: Photography
+  items:
+    - image: /assets/photo-1.jpg
+      alt: Snow mountains above a valley of clouds, a village on the ridge below
