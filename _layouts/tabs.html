@@ -1,0 +1,44 @@
+---
+layout: default
+---
+<section class="intro">
+  <h1>Lingxian Bao</h1>
+  <p>Chords from the bar, light from the sky, code by the waves.</p>
+</section>
+<nav class="tabs">
+  <a href="/"{% if page.tab == 'apps' %} aria-current="page"{% endif %}>Apps</a>
+  <a href="/music/"{% if page.tab == 'music' %} aria-current="page"{% endif %}>Music</a>
+  <a href="/photos/"{% if page.tab == 'photos' %} aria-current="page"{% endif %}>Photography</a>
+</nav>
+{% assign items = site.data.work[page.tab] %}
+{% if page.tab == 'photos' %}
+<div class="photos">
+{% for item in items %}<a href="{{ item.image }}"><img src="{{ item.image }}" alt="{{ item.alt }}" loading="lazy"></a>{% endfor %}
+</div>
+<dialog class="viewer" aria-label="Photo viewer">
+  <img alt="">
+  <button class="prev" aria-label="Previous">‹</button>
+  <button class="next" aria-label="Next">›</button>
+  <button class="close" aria-label="Close">×</button>
+</dialog>
+<script src="/assets/viewer.js" defer></script>
+{% elsif page.tab == 'music' %}
+{% for item in items %}<iframe class="embed" src="https://open.spotify.com/embed/track/{{ item.spotify }}" height="352" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" title="Spotify player"></iframe>{% endfor %}
+<p class="more"><a href="https://open.spotify.com/artist/0PlFXUtqsr6CuAsj6DiHeT">Floating Strings on Spotify</a></p>
+{% else %}
+{% for item in items %}
+<article class="app">
+  {% if item.icon %}<img src="{{ item.icon }}" alt="{{ item.name }} icon">{% endif %}
+  <div>
+    <h2>{{ item.name }}</h2>
+    {% if item.tag %}<p class="tag">{{ item.tag }}</p>{% endif %}
+    {% if item.text %}<p>{{ item.text }}</p>{% endif %}
+    <div class="links">
+      {% if item.note %}<span>{{ item.note }}</span>{% endif %}
+      {% for l in item.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+    </div>
+  </div>
+</article>
+{% endfor %}
+{% endif %}
+{{ content }}

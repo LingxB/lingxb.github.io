@@ -1,0 +1,21 @@
+# One entry per tab, in order. Tab pages: index.html (apps), music.html, photos.html.
+apps:
+  - name: FlexMeal
+    icon: /assets/flexmeal-icon.png
+    tag: Meal & macro planner for iPhone
+    text: Plan meals around what's left today. Go over one day and FlexMeal spreads the difference across the next few. No account, no ads.
+    note: Coming soon to the App Store
+    links:
+      - { label: Support, url: /flexmeal/support }
+      - { label: Privacy, url: /flexmeal/privacy }
+
+music:
+  - spotify: 0BRkeMLC18x0C8HCcX41N8  # "Phases" by Floating Strings
+
+photos:
+  - image: /assets/photo-1.jpg
+    alt: Snow mountains above a valley of clouds, a village on the ridge below
+  - image: /assets/photo-2.jpg
+    alt: Glass-roofed station and a weather tower on a mountain summit, half in cloud
+  - image: /assets/photo-3.jpg
+    alt: Looking down a rocky ridge into a valley with towns, clouds drifting over
