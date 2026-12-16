@@ -3,7 +3,8 @@ apps:
   - name: FlexMeal
     icon: /assets/flexmeal-icon.png
     tag: Meal & macro planner for iPhone
-    text: Plan meals around what's left today. Go over one day and FlexMeal spreads the difference across the next few. No account, no ads.
+    headline: Know what fits your next meal. Even after a big lunch.
+    text: FlexMeal picks a meal from the ones you already eat and sizes it to the calories and protein you have left today. Went over? Your week adjusts. No account, no ads, no tracking.
     note: Coming soon to the App Store
     links:
       - { label: Support, url: /flexmeal/support }

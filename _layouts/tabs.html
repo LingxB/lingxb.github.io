@@ -37,6 +37,7 @@ layout: default
   <div>
     <h2>{{ item.name }}</h2>
     {% if item.tag %}<p class="tag">{{ item.tag }}</p>{% endif %}
+    {% if item.headline %}<p class="headline">{{ item.headline }}</p>{% endif %}
     {% if item.text %}<p>{{ item.text }}</p>{% endif %}
     <div class="links">
       {% if item.note %}<span>{{ item.note }}</span>{% endif %}
