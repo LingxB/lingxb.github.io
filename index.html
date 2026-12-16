@@ -9,7 +9,7 @@ description: Independent developer based in Barcelona. Maker of FlexMeal, a meal
 {% for group in site.data.work %}{% if group.items.size > 0 %}
 <h3 class="section-label">{{ group.section }}</h3>
 {% for item in group.items %}{% if item.spotify %}
-<iframe class="embed" src="https://open.spotify.com/embed/track/{{ item.spotify }}" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" title="Spotify player"></iframe>
+<iframe class="embed" src="https://open.spotify.com/embed/track/{{ item.spotify }}" height="352" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" title="Spotify player"></iframe>
 {% elsif item.image %}
 <figure class="photo"><img src="{{ item.image }}" alt="{{ item.alt }}" loading="lazy">{% if item.name %}<figcaption>{{ item.name }}</figcaption>{% endif %}</figure>
 {% else %}
