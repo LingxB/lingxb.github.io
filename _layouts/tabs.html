@@ -12,9 +12,14 @@ layout: default
 </nav>
 {% assign items = site.data.work[page.tab] %}
 {% if page.tab == 'photos' %}
-<div class="photos">
-{% for item in items %}<a href="{{ item.image }}"><img src="{{ item.image }}" alt="{{ item.alt }}" loading="lazy"></a>{% endfor %}
-</div>
+{% comment %}Two columns: each photo goes to the shorter column (heights from width/height in _data/work.yml).{% endcomment %}
+{% assign ha = 0.0 %}{% assign hb = 0.0 %}{% assign cola = "" %}{% assign colb = "" %}
+{% for item in items %}
+{% capture tile %}<a href="{{ item.image }}" data-i="{{ forloop.index0 }}"><img src="{{ item.image }}" alt="{{ item.alt }}" width="{{ item.width }}" height="{{ item.height }}"></a>{% endcapture %}
+{% assign r = item.height | times: 1.0 | divided_by: item.width %}
+{% if ha <= hb %}{% assign cola = cola | append: tile %}{% assign ha = ha | plus: r %}{% else %}{% assign colb = colb | append: tile %}{% assign hb = hb | plus: r %}{% endif %}
+{% endfor %}
+<div class="photos"><div class="col">{{ cola }}</div><div class="col">{{ colb }}</div></div>
 <dialog class="viewer" aria-label="Photo viewer">
   <img alt="">
   <button class="prev" aria-label="Previous">‹</button>

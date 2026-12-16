@@ -35,10 +35,11 @@ footer{color:var(--muted);font-size:14px;padding-top:48px;padding-bottom:40px}
 .more{font-size:15px}
 footer{display:flex;gap:18px;flex-wrap:wrap}
 footer a{color:var(--muted)}
-.photos{columns:2;column-gap:12px}
-.photos a{display:block;break-inside:avoid;margin-bottom:12px}
+.photos{display:flex;gap:12px;align-items:flex-start}
+.photos .col{flex:1;min-width:0}
+.photos a{display:block;margin-bottom:12px}
 .photos img{width:100%;height:auto;display:block;border-radius:12px}
-@media (max-width:520px){.photos{column-gap:8px}.photos a{margin-bottom:8px}.photos img{border-radius:8px}}
+@media (max-width:520px){.photos{gap:8px}.photos a{margin-bottom:8px}.photos img{border-radius:8px}}
 .viewer{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh}
 .viewer::backdrop{background:rgba(0,0,0,.92)}
 .viewer img{position:absolute;inset:0;margin:auto;max-width:94vw;max-height:90vh;border-radius:6px}

@@ -14,8 +14,14 @@ music:
 
 photos:
   - image: /assets/photo-1.jpg
+    width: 2000
+    height: 1125
     alt: Snow mountains above a valley of clouds, a village on the ridge below
   - image: /assets/photo-2.jpg
+    width: 2000
+    height: 1334
     alt: Glass-roofed station and a weather tower on a mountain summit, half in cloud
   - image: /assets/photo-3.jpg
+    width: 1334
+    height: 2000
     alt: Looking down a rocky ridge into a valley with towns, clouds drifting over

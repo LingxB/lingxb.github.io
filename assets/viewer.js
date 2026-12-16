@@ -1,5 +1,5 @@
 // Tap a photo to view it large; swipe, arrow keys or the side buttons move between photos.
-const links = [...document.querySelectorAll('.photos a')];
+const links = [...document.querySelectorAll('.photos a')].sort((a, b) => a.dataset.i - b.dataset.i);
 const dlg = document.querySelector('.viewer');
 if (dlg && dlg.showModal) {
   const img = dlg.querySelector('img');
