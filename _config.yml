@@ -1,0 +1,11 @@
+title: Lingxian Bao
+description: Independent developer in Barcelona. Maker of FlexMeal.
+url: https://lingxb.github.io
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: true
+exclude: [README.md]
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }

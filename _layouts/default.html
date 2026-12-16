@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  {% if page.url != "/" %}<a class="home" href="/">{{ site.title }}</a>{% endif %}
+  {% if page.lang %}
+  {% assign base = page.url | remove: '.zh.html' | remove: '.es.html' | remove: '.html' %}
+  <nav class="langs">
+    <a href="{{ base }}"{% if page.lang == 'en' %} aria-current="page"{% endif %}>English</a>
+    <a href="{{ base }}.zh"{% if page.lang == 'zh-Hans' %} aria-current="page"{% endif %}>中文</a>
+    <a href="{{ base }}.es"{% if page.lang == 'es' %} aria-current="page"{% endif %}>Español</a>
+  </nav>
+  {% endif %}
+</header>
+<main{% if page.lang %} class="doc"{% endif %}>
+{{ content }}
+</main>
+<footer>© {{ site.time | date: '%Y' }} Lingxian Bao</footer>
+</body>
+</html>
