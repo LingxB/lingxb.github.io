@@ -1,0 +1,12 @@
+# Homepage sections, in order. A section shows only when it has items.
+# Add Music / Photography here later: same fields; icon and links are optional.
+- section: Apps
+  items:
+    - name: FlexMeal
+      icon: /assets/flexmeal-icon.png
+      tag: Meal & macro planner for iPhone
+      text: Plan meals around what's left today. Go over one day and FlexMeal spreads the difference across the next few. No account, no ads.
+      note: Coming soon to the App Store
+      links:
+        - { label: Support, url: /flexmeal/support }
+        - { label: Privacy, url: /flexmeal/privacy }

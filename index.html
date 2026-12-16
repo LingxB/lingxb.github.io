@@ -1,25 +1,27 @@
 ---
-description: Independent developer in Barcelona. Maker of FlexMeal, a meal and macro planner for iPhone.
+description: Independent developer based in Barcelona. Maker of FlexMeal, a meal and macro planner for iPhone.
 ---
 <section class="intro">
   <h1>Lingxian Bao</h1>
-  <p>Independent developer in Barcelona. I build small apps I use every day.</p>
+  <p>Independent developer based in Barcelona. I build small apps I use every day.</p>
 </section>
 
-<h3 class="section-label">Apps</h3>
+{% for group in site.data.work %}{% if group.items.size > 0 %}
+<h3 class="section-label">{{ group.section }}</h3>
+{% for item in group.items %}
 <article class="app">
-  <img src="/assets/flexmeal-icon.png" alt="FlexMeal icon">
+  {% if item.icon %}<img src="{{ item.icon }}" alt="{{ item.name }} icon">{% endif %}
   <div>
-    <h2>FlexMeal</h2>
-    <p class="tag">Meal &amp; macro planner for iPhone</p>
-    <p>Plan meals around what's left today. Go over one day and FlexMeal spreads the difference across the next few. No account, no ads.</p>
+    <h2>{{ item.name }}</h2>
+    {% if item.tag %}<p class="tag">{{ item.tag }}</p>{% endif %}
+    {% if item.text %}<p>{{ item.text }}</p>{% endif %}
     <div class="links">
-      <span>Coming soon to the App Store</span>
-      <a href="/flexmeal/support">Support</a>
-      <a href="/flexmeal/privacy">Privacy</a>
+      {% if item.note %}<span>{{ item.note }}</span>{% endif %}
+      {% for l in item.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
     </div>
   </div>
 </article>
+{% endfor %}{% endif %}{% endfor %}
 
 <h3 class="section-label">Contact</h3>
 <p class="contact"><a href="https://github.com/LingxB">GitHub</a><a href="mailto:flexmeal.support@gmail.com">flexmeal.support@gmail.com</a></p>
