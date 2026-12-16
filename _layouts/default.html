@@ -9,7 +9,7 @@
 </head>
 <body>
 <header class="top">
-  {% if page.url != "/" %}<a class="home" href="/">{{ site.title }}</a>{% endif %}
+  {% if page.tab == nil %}<a class="home" href="/">{{ site.title }}</a>{% endif %}
   {% if page.lang %}
   {% assign base = page.url | remove: '.zh.html' | remove: '.es.html' | remove: '.html' %}
   <nav class="langs">
@@ -22,6 +22,6 @@
 <main{% if page.lang %} class="doc"{% endif %}>
 {{ content }}
 </main>
-<footer>© {{ site.time | date: '%Y' }} Lingxian Bao</footer>
+<footer><span>© {{ site.time | date: '%Y' }} Lingxian Bao</span><a href="https://github.com/LingxB">GitHub</a><a href="mailto:flexmeal.support@gmail.com">Email</a></footer>
 </body>
 </html>

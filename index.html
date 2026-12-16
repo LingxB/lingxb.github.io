@@ -1,31 +1,5 @@
 ---
+layout: tabs
+tab: apps
 description: Independent developer based in Barcelona. Maker of FlexMeal, a meal and macro planner for iPhone.
 ---
-<section class="intro">
-  <h1>Lingxian Bao</h1>
-  <p>Independent developer based in Barcelona. I build small apps I use every day.</p>
-</section>
-
-{% for group in site.data.work %}{% if group.items.size > 0 %}
-<h3 class="section-label">{{ group.section }}</h3>
-{% for item in group.items %}{% if item.spotify %}
-<iframe class="embed" src="https://open.spotify.com/embed/track/{{ item.spotify }}" height="352" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" title="Spotify player"></iframe>
-{% elsif item.image %}
-<figure class="photo"><img src="{{ item.image }}" alt="{{ item.alt }}" loading="lazy">{% if item.name %}<figcaption>{{ item.name }}</figcaption>{% endif %}</figure>
-{% else %}
-<article class="app">
-  {% if item.icon %}<img src="{{ item.icon }}" alt="{{ item.name }} icon">{% endif %}
-  <div>
-    <h2>{{ item.name }}</h2>
-    {% if item.tag %}<p class="tag">{{ item.tag }}</p>{% endif %}
-    {% if item.text %}<p>{{ item.text }}</p>{% endif %}
-    <div class="links">
-      {% if item.note %}<span>{{ item.note }}</span>{% endif %}
-      {% for l in item.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
-    </div>
-  </div>
-</article>
-{% endif %}{% endfor %}{% endif %}{% endfor %}
-
-<h3 class="section-label">Contact</h3>
-<p class="contact"><a href="https://github.com/LingxB">GitHub</a><a href="https://open.spotify.com/artist/0PlFXUtqsr6CuAsj6DiHeT">Spotify</a><a href="mailto:flexmeal.support@gmail.com">flexmeal.support@gmail.com</a></p>
