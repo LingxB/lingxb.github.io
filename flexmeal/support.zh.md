@@ -5,13 +5,13 @@ lang: zh-Hans
 
 # FlexMeal 帮助与支持
 
-有问题、遇到 bug，或者找不到某个食物？请发邮件到 **[flexmeal.support@gmail.com](mailto:flexmeal.support@gmail.com)**，我们一般几天内回复。
+有问题、遇到 bug，或者找不到某个食物？请发邮件到 **[support@flexmealapp.com](mailto:support@flexmealapp.com)**，我们一般几天内回复。
 
 附上 iPhone 型号、iOS 版本和 App 版本（设置 → 关于），能更快帮你解决。
 
 ## 常见问题
 
-**需要注册账号吗？** 不需要。你的数据只存在你的手机和你自己的 iCloud 里。
+**需要注册账号吗？** 不需要。数据通过你自己的 iCloud 同步。
 
 **换了新 iPhone，数据怎么迁移？** 用同一个 Apple ID 登录，并为 FlexMeal 打开 iCloud，数据会自动同步过来。
 
