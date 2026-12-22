@@ -12,7 +12,7 @@ lang: zh-Hans
 ## 1. 数据控制者
 
 Lingxian Bao，独立开发者，西班牙巴塞罗那  
-邮箱：[flexmeal.support@gmail.com](mailto:flexmeal.support@gmail.com)
+邮箱：[support@flexmealapp.com](mailto:support@flexmealapp.com)
 
 ## 2. 保存在你的设备和 iCloud 账户中的数据
 
@@ -95,4 +95,4 @@ FlexMeal 不面向 16 岁以下儿童，开发者不会在知情的情况下处�
 
 ## 12. 联系方式
 
-Lingxian Bao · 西班牙巴塞罗那 · [flexmeal.support@gmail.com](mailto:flexmeal.support@gmail.com)
+Lingxian Bao · 西班牙巴塞罗那 · [support@flexmealapp.com](mailto:support@flexmealapp.com)

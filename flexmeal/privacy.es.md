@@ -12,7 +12,7 @@ Esta política explica cómo se tratan los datos personales en la app FlexMeal p
 ## 1. Responsable del tratamiento
 
 Lingxian Bao, desarrollador independiente, Barcelona, España  
-Correo: [flexmeal.support@gmail.com](mailto:flexmeal.support@gmail.com)
+Correo: [support@flexmealapp.com](mailto:support@flexmealapp.com)
 
 ## 2. Datos guardados en tu dispositivo y en tu cuenta de iCloud
 
@@ -95,4 +95,4 @@ Esta política puede actualizarse cuando cambie la app. Se revisará la fecha de
 
 ## 12. Contacto
 
-Lingxian Bao · Barcelona, España · [flexmeal.support@gmail.com](mailto:flexmeal.support@gmail.com)
+Lingxian Bao · Barcelona, España · [support@flexmealapp.com](mailto:support@flexmealapp.com)
