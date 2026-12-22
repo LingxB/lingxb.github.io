@@ -12,7 +12,7 @@ This policy explains how personal data is handled in the FlexMeal iOS app ("Flex
 ## 1. Data controller
 
 Lingxian Bao, independent developer, Barcelona, Spain  
-Email: [flexmeal.support@gmail.com](mailto:flexmeal.support@gmail.com)
+Email: [support@flexmealapp.com](mailto:support@flexmealapp.com)
 
 ## 2. Data stored on your device and in your iCloud account
 
@@ -95,4 +95,4 @@ This policy may be updated when the app changes. The effective date above will b
 
 ## 12. Contact
 
-Lingxian Bao · Barcelona, Spain · [flexmeal.support@gmail.com](mailto:flexmeal.support@gmail.com)
+Lingxian Bao · Barcelona, Spain · [support@flexmealapp.com](mailto:support@flexmealapp.com)
