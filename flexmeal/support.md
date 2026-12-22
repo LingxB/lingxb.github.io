@@ -5,13 +5,13 @@ lang: en
 
 # FlexMeal Support
 
-Questions, bugs or a food you can't find? Email **[flexmeal.support@gmail.com](mailto:flexmeal.support@gmail.com)**. We usually reply within a few days.
+Questions, bugs or a food you can't find? Email **[support@flexmealapp.com](mailto:support@flexmealapp.com)**. We usually reply within a few days.
 
 It helps to include your iPhone model, iOS version and the app version (Settings → About).
 
 ## Common questions
 
-**Do I need an account?** No. Your data stays on your phone and in your own iCloud.
+**Do I need an account?** No. Your data syncs through your own iCloud.
 
 **How do I move my data to a new iPhone?** Sign in with the same Apple ID and keep iCloud on for FlexMeal; your data syncs over.
 
