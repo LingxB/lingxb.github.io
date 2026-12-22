@@ -5,13 +5,13 @@ lang: en
 
 # FlexMeal Privacy Policy
 
-Effective date: 2026-12-16
+Effective date: 2026-12-22
 
-This policy explains how personal data is handled in the FlexMeal iOS app ("FlexMeal", "the app"). FlexMeal is designed so that the data you enter stays on your device and in your own iCloud account; the developer processes personal data only in the limited cases described below.
+This policy explains how personal data is handled in the FlexMeal iOS app ("FlexMeal", "the app") and on its website, flexmealapp.com. FlexMeal is designed so that the data you enter stays on your device and in your own iCloud account; the developer processes personal data only in the limited cases described below.
 
 ## 1. Data controller
 
-Lingxian Bao, independent developer, Barcelona, Spain
+Lingxian Bao, independent developer, Barcelona, Spain  
 Email: [flexmeal.support@gmail.com](mailto:flexmeal.support@gmail.com)
 
 ## 2. Data stored on your device and in your iCloud account
@@ -47,6 +47,10 @@ Purchases are processed by Apple. The developer receives no payment details, onl
 
 If you have chosen to share analytics with app developers in iOS Settings → Privacy & Security → Analytics & Improvements, Apple may provide the developer with anonymised crash reports.
 
+### 4.5 Website
+
+The website is hosted by Cloudflare. To count page visits it uses Cloudflare Web Analytics, which sets no cookies, stores nothing on your device and does not identify individual visitors. Like any web host, Cloudflare processes your IP address to deliver the pages.
+
 ## 5. Purposes and legal bases
 
 | Processing | Purpose | Legal basis (GDPR) |
@@ -54,20 +58,22 @@ If you have chosen to share analytics with app developers in iOS Settings → Pr
 | Help improve suggestions (4.1) | Improve meal suggestions and food search | Consent, Art. 6(1)(a) |
 | Subscription status (4.3) | Provide the paid service | Performance of a contract, Art. 6(1)(b) |
 | Crash reports (4.4) | Fix errors | Legitimate interest in a working app, Art. 6(1)(f) |
+| Website hosting and visit counts (4.5) | Run the site and see which pages are read | Legitimate interest, Art. 6(1)(f) |
 | Support emails | Answer your request | Legitimate interest, Art. 6(1)(f) |
 
-The developer does not use personal data for advertising, does not track you across apps or websites, does not use third-party analytics or advertising SDKs, and does not sell personal data.
+The developer does not use personal data for advertising, does not track you across apps or websites, does not use advertising or third-party analytics SDKs in the app, and does not sell personal data.
 
 ## 6. Recipients
 
 - **Apple** hosts the shared data (4.1) in the app's iCloud CloudKit database as a service provider, and processes purchases and crash reports.
 - **Open Food Facts** receives barcode numbers (4.2) and is responsible for its own processing.
+- **Cloudflare** hosts the website and counts visits (4.5) as a service provider.
 
 No other recipients receive personal data.
 
 ## 7. International transfers
 
-Apple may store data in data centres outside the European Economic Area. Such transfers are covered by Apple's safeguards, including the EU-U.S. Data Privacy Framework and Standard Contractual Clauses.
+Apple and Cloudflare may store data in data centres outside the European Economic Area. Such transfers are covered by their safeguards, including the EU-U.S. Data Privacy Framework and Standard Contractual Clauses.
 
 ## 8. Retention
 

@@ -5,13 +5,13 @@ lang: es
 
 # Política de privacidad de FlexMeal
 
-Fecha de entrada en vigor: 2026-12-16
+Fecha de entrada en vigor: 2026-12-22
 
-Esta política explica cómo se tratan los datos personales en la app FlexMeal para iOS («FlexMeal», «la app»). FlexMeal está diseñada para que los datos que introduces se queden en tu dispositivo y en tu propia cuenta de iCloud; el desarrollador solo trata datos personales en los casos limitados que se describen a continuación.
+Esta política explica cómo se tratan los datos personales en la app FlexMeal para iOS («FlexMeal», «la app») y en su web, flexmealapp.com. FlexMeal está diseñada para que los datos que introduces se queden en tu dispositivo y en tu propia cuenta de iCloud; el desarrollador solo trata datos personales en los casos limitados que se describen a continuación.
 
 ## 1. Responsable del tratamiento
 
-Lingxian Bao, desarrollador independiente, Barcelona, España
+Lingxian Bao, desarrollador independiente, Barcelona, España  
 Correo: [flexmeal.support@gmail.com](mailto:flexmeal.support@gmail.com)
 
 ## 2. Datos guardados en tu dispositivo y en tu cuenta de iCloud
@@ -47,6 +47,10 @@ Las compras las procesa Apple. El desarrollador no recibe datos de pago, solo el
 
 Si has elegido compartir análisis con los desarrolladores de apps en Ajustes de iOS → Privacidad y seguridad → Análisis y mejoras, Apple puede facilitar al desarrollador informes de fallos anonimizados.
 
+### 4.5 Sitio web
+
+La web está alojada en Cloudflare. Para contar las visitas usa Cloudflare Web Analytics, que no usa cookies, no guarda nada en tu dispositivo y no identifica a los visitantes. Como cualquier servicio de alojamiento, Cloudflare trata tu dirección IP para mostrar las páginas.
+
 ## 5. Finalidades y bases jurídicas
 
 | Tratamiento | Finalidad | Base jurídica (RGPD) |
@@ -54,20 +58,22 @@ Si has elegido compartir análisis con los desarrolladores de apps en Ajustes de
 | Ayudar a mejorar las sugerencias (4.1) | Mejorar las sugerencias de comidas y la búsqueda de alimentos | Consentimiento, art. 6.1.a |
 | Estado de la suscripción (4.3) | Prestar el servicio de pago | Ejecución de un contrato, art. 6.1.b |
 | Informes de fallos (4.4) | Corregir errores | Interés legítimo en el buen funcionamiento de la app, art. 6.1.f |
+| Alojamiento web y recuento de visitas (4.5) | Mantener la web y saber qué páginas se leen | Interés legítimo, art. 6.1.f |
 | Correos de soporte | Responder a tu solicitud | Interés legítimo, art. 6.1.f |
 
-El desarrollador no usa datos personales con fines publicitarios, no te sigue entre apps o sitios web, no utiliza SDK de analítica ni de publicidad de terceros y no vende datos personales.
+El desarrollador no usa datos personales con fines publicitarios, no te sigue entre apps o sitios web, no utiliza SDK de analítica ni de publicidad de terceros en la app y no vende datos personales.
 
 ## 6. Destinatarios
 
 - **Apple** aloja los datos compartidos (4.1) en la base de datos CloudKit de iCloud de la app como proveedor de servicios, y procesa las compras y los informes de fallos.
 - **Open Food Facts** recibe los números de código de barras (4.2) y es responsable de su propio tratamiento.
+- **Cloudflare** aloja la web y cuenta las visitas (4.5) como proveedor de servicios.
 
 Ningún otro destinatario recibe datos personales.
 
 ## 7. Transferencias internacionales
 
-Apple puede almacenar datos en centros de datos fuera del Espacio Económico Europeo. Estas transferencias están amparadas por las garantías de Apple, incluidos el Marco de Privacidad de Datos UE-EE. UU. y las cláusulas contractuales tipo.
+Apple y Cloudflare pueden almacenar datos en centros de datos fuera del Espacio Económico Europeo. Estas transferencias están amparadas por sus garantías, incluidos el Marco de Privacidad de Datos UE-EE. UU. y las cláusulas contractuales tipo.
 
 ## 8. Conservación
 

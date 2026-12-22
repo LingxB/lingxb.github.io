@@ -48,3 +48,4 @@ footer a{color:var(--muted)}
 .viewer .next{right:8px;top:50%;transform:translateY(-50%)}
 .viewer .close{right:8px;top:8px;font-size:36px}
 .app .headline{font-weight:600;margin-bottom:6px}
+.moved{max-width:680px;margin:16px auto 0;padding:12px 24px;font-size:15px;color:var(--muted);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
