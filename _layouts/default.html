@@ -22,6 +22,11 @@
   </nav>
   {% endif %}
 </header>
+{% if page.lang %}
+{% assign name = page.url | split: '/' | last | split: '.' | first %}
+{% case page.lang %}{% when 'zh-Hans' %}{% assign pre = '/zh' %}{% assign msg = 'FlexMeal 有了自己的网站：' %}{% when 'es' %}{% assign pre = '/es' %}{% assign msg = 'FlexMeal ya tiene su propia web: ' %}{% else %}{% assign pre = '' %}{% assign msg = 'FlexMeal now has its own website: ' %}{% endcase %}
+<p class="moved">{{ msg }}<a href="https://flexmealapp.com{{ pre }}/{{ name }}">flexmealapp.com{{ pre }}/{{ name }}</a></p>
+{% endif %}
 <main{% if page.lang %} class="doc"{% endif %}>
 {{ content }}
 </main>
