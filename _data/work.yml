@@ -7,8 +7,9 @@ apps:
     text: FlexMeal picks a meal from the ones you already eat and sizes it to the calories and protein you have left today. Went over? We spread it across the next few days. No account, no ads, no tracking.
     note: Coming soon to the App Store
     links:
-      - { label: Support, url: /flexmeal/support }
-      - { label: Privacy, url: /flexmeal/privacy }
+      - { label: Website, url: "https://flexmealapp.com" }
+      - { label: Support, url: "https://flexmealapp.com/support" }
+      - { label: Privacy, url: "https://flexmealapp.com/privacy" }
 
 music:
   - spotify: 0BRkeMLC18x0C8HCcX41N8  # "Phases" by Floating Strings
