@@ -1,5 +1,6 @@
 ---
 title: Política de privacidad de FlexMeal
+description: "Cómo tratan tus datos la app FlexMeal y flexmealapp.com: dónde se guardan, quién los recibe y cuáles son tus derechos."
 lang: es
 ---
 
@@ -37,7 +38,7 @@ No se recogen tu nombre, correo electrónico, ubicación, contactos, fotos, dato
 
 ### 4.2 Consulta de códigos de barras
 
-El escaneo de códigos de barras y etiquetas usa la cámara, y las imágenes se procesan en tu dispositivo. Al escanear un código de barras, solo se envía el número del código a [Open Food Facts](https://world.openfoodfacts.org) para obtener la información del producto. El desarrollador no recibe esta consulta.
+El escaneo de códigos de barras usa la cámara, y las imágenes se procesan en tu dispositivo. Al escanear un código de barras, solo se envía el número del código a [Open Food Facts](https://world.openfoodfacts.org) para obtener la información del producto. El desarrollador no recibe esta consulta.
 
 ### 4.3 Suscripciones
 
