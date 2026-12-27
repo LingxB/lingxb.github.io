@@ -1,5 +1,6 @@
 ---
 title: FlexMeal Privacy Policy
+description: "How the FlexMeal app and flexmealapp.com handle your data: what is stored where, who receives it and your rights."
 lang: en
 ---
 
@@ -37,7 +38,7 @@ Your name, email address, location, contacts, photos, Apple Health data and devi
 
 ### 4.2 Barcode lookup
 
-Barcode and label scanning use the camera, and images are processed on your device. When a barcode is scanned, only the barcode number is sent to [Open Food Facts](https://world.openfoodfacts.org) to retrieve product information. The developer does not receive this request.
+Barcode scanning uses the camera, and images are processed on your device. When a barcode is scanned, only the barcode number is sent to [Open Food Facts](https://world.openfoodfacts.org) to retrieve product information. The developer does not receive this request.
 
 ### 4.3 Subscriptions
 

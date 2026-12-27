@@ -1,5 +1,6 @@
 ---
 title: FlexMeal 隐私政策
+description: "FlexMeal 应用和 flexmealapp.com 如何处理你的数据：存在哪里、谁会收到、你有哪些权利。"
 lang: zh-Hans
 ---
 
@@ -37,7 +38,7 @@ Lingxian Bao，独立开发者，西班牙巴塞罗那
 
 ### 4.2 条形码查询
 
-条形码和营养标签扫描使用相机，图像在你的设备上处理。扫描条形码时，仅将条形码数字发送至 [Open Food Facts](https://world.openfoodfacts.org) 以获取商品信息。开发者不会收到该请求。
+条形码扫描使用相机，图像在你的设备上处理。扫描条形码时，仅将条形码数字发送至 [Open Food Facts](https://world.openfoodfacts.org) 以获取商品信息。开发者不会收到该请求。
 
 ### 4.3 订阅
 
